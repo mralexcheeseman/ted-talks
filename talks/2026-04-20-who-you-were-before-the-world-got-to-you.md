@@ -1,57 +1,125 @@
 ## WHO YOU WERE BEFORE THE WORLD GOT TO YOU
 
-*The self isn't hiding. It's buried. And the question was never discovery — it was subtraction.*
+*You've been written over. The first words are still on the page.*
 
 **Theme:** philosophy
 
 **Source idea:** Who am I before the world tells me who to be
 
----
-
-**01 — THE HOOK [0:00 – 0:35]**
-
-In 1998, a researcher at the Walters Art Museum in Baltimore put a thirteenth-century prayer book under ultraviolet light. The prayer book was worth almost nothing. What happened next was worth everything. Because bleeding through the ink, from underneath eight hundred years of a monk's handwriting, came something else. Archimedes' own words. His proofs. His diagrams. We thought lost to history. But The monks had scraped the original parchment clean and written over it. They needed the vellum. They didn't need Archimedes. The book scholars called this a palimpsest — a manuscript erased and rewritten — but it had been carrying the original all along. Just buried.
-
-> **SLIDE:** *Close-up of the Archimedes palimpsest under ultraviolet light. Ancient Greek text glowing gold beneath medieval Latin script. No title. No caption.*
+**The ONE idea:** You were written over, and the original is still legible.
 
 ---
 
-**02 — THE PAIN POINT [0:35 – 1:10]**
+**01. THE HOOK [0:00 – 0:35]**
 
-You are a palimpsest. Every expectation written over you by a parent who needed you to be safe. Every role you learned to play because the original response was too much, too loud, too strange. Every "you should" that arrived before you were old enough to question it. By the time most people reach thirty, they've been overwritten so many times they can't feel the original underneath. They call it maturity. We call it fitting in. Society calls the weight of other people's handwriting — themselves. Psychologists have a name for this: the accumulated self. The version of you built not from the inside out, but from the outside in. The most dangerous thing about it is how comfortable it becomes.
+October 1998. Christie's, New York. The hammer comes down on a prayer book that looks like it was pulled out of a fire. [PAUSE]
 
-> **SLIDE:** *Single word: COMFORTABLE. Slightly blurred, as if seen through rain-streaked glass.*
+The pages are black with mould. The edges are charred. Somebody has just paid $2 million for it.
+
+Back in 1229, a priest called Ioannes Myronas had prayers to write. So he took an old Greek manuscript, erased it, and wrote on top.
+
+What he erased was Archimedes. [BEAT]
+
+Scholars had been squinting at those pages since 1906. Then a museum in Baltimore put them under ultraviolet light. And up through the prayers came the proofs.
+
+Almost 800 years under somebody else's handwriting. [DROP] And Archimedes was still there.
+
+> **SLIDE:** *One page of the Archimedes Palimpsest under ultraviolet light, faint Greek text and a diagram showing beneath darker Greek prayers, no title.*
 
 ---
 
-**03 — THE SURPRISE [1:10 – 1:50]**
+**02. THE PAIN POINT [0:35 – 1:15]**
 
-But here's our reality You are not trying to find yourself. You already know who you are. So our question isn't discovery — it's subtraction. Every self-help industry in the world is built on addition. Add a habit. Add a framework. Add a morning routine. But the original isn't gone. It's underneath everything you added. Those researchers didn't write new text to recover Archimedes. They used light to see what was already there. You don't need more self-work. You need less performance. Your tru self isn't missing. It's buried.
+The word for a page like that is a palimpsest.
 
-> **SLIDE:** *Large white text on black: "You don't need to find yourself. You need to stop covering yourself up."*
+You're one too.
+
+Somebody needed you safe, so they wrote *careful* on you. Somebody needed you quiet. Then you got a job, and the job came with a voice, and one night you heard yourself using it at dinner.
+
+> **[ALEX: YOUR MOMENT GOES HERE. 2 or 3 sentences, about 40 words. One real time you caught yourself living in someone else's handwriting: where you were, who was there, what you said. Cut this box before you go on stage.]**
+
+In 1960 a psychoanalyst called Donald Winnicott wrote about the false self. The you that learned to comply. And it's good at its job. People like it. It gets promoted.
+
+You've read the prayers for so long, you've forgotten there's anything under them. [BEAT]
+
+> **SLIDE:** *Single word: COMPLY. Slightly blurred, as if seen through rain-streaked glass.*
 
 ---
 
-**04 — THE RUSH OF DOING NOTHING [1:50 – 2:20]**
+**03. THE SURPRISE [1:15 – 1:50]**
 
-Every instinct will tell you to move. To optimise. To journal your way to authenticity, track your feelings, run the diagnostic. But what if the bravest thing is to stop adding? To breathe?  To truly listes.  As deep insdie You already know which rooms you come alive in. You already know which conversations make you want to leave your own body. You already know. You've known for years. You just haven't been allowed to trust it. 
+I love what happened in Baltimore, because nobody got Archimedes back by writing. They changed the light.
 
-I want you to Sit with this. Not as a technique. Not as a practice. Just sit. That discomfort you'll start to feel — that is the original bleeding through.
+Now look at how we go about it. We buy the journal. We set the alarm for 5am. We sign up for the course, and the course has a workbook.
+
+You keep looking for yourself, and all you're doing is adding ink. [PAUSE]
+
+Your true self isn't missing. It's buried.
+
+> **SLIDE:** *Large white text on black: "All you're doing is adding ink."*
+
+---
+
+**04. THE RUSH OF DOING NOTHING [1:50 – 2:25]**
+
+[SLOW] And now you want to start scrubbing. Tonight. A list, a plan, a bonfire of other people's expectations.
+
+Scrubbing is how the page got damaged in the first place. [PAUSE]
+
+So put the pen down. Breathe. You already know which rooms you come alive in. You know whose name on your phone makes your shoulders climb.
+
+[DROP] You've known for years. You were waiting for someone to ask.
+
+It takes nerve to look at that for one whole evening and fix nothing.
 
 > **SLIDE:** *Black screen. Silence. Hold for two beats.*
 
 ---
 
-**05 — THE PATH [2:20 – 2:50]**
+**05. THE PATH [2:25 – 2:55]**
 
-So, I'll give you Three moves. That's all. First: notice what makes you forget time. Not what you're good at. What makes you forget. Second: notice what tightens in your chest when someone tells you to want something. That tightening is your body disagreeing before your brain can stop it. Third: choose one room in your life — one conversation, one decision — where you stop performing. Not forever. Just once. And see what comes through.
+So I'll give you 3 moves. They're small.
 
-> **SLIDE:** *Three lines of plain white text on black: "Forget time. / Trust the tightening. / Stop performing." No bullet points. Wide line spacing.*
+Tonight, write down the last thing that made you forget the time. One line will do.
+
+Tomorrow, catch an "I should" on its way out of your mouth, and ask whose handwriting it's in.
+
+Then pick one conversation this week and say the bit you'd normally edit out. Just once. You can go back to being agreeable on Friday.
+
+> **SLIDE:** *Three lines of plain white text on black, widely spaced: "What made you forget the time? / Whose handwriting is that? / Say the bit you'd edit out."*
 
 ---
 
-**06 — THE CLOSE [2:50 – 3:00]**
+**06. THE CLOSE [2:55 – 3:15]**
 
-Those monks needed the parchment. It wasnt because they were trying to erase Archimedes. They just had prayers to write and no vellum to spare. The people who overwrote you aren't villains. They just had needs, and you were available. But Archimedes is still there. And so are you. All you need is the right light.
+Myronas had prayers to write, and there was a page. The people who wrote over you weren't villains. They had needs, and there you were. [BEAT]
+
+You're still under there. [DROP] All you need is the right light. [HOLD]
+
+> **SLIDE:** *The page from the opening, the prayers now faded almost to nothing and the Greek beneath them bright.*
+
+---
 
 > **CLOSING LINE:** *"All you need is the right light."*
+
+---
+
+**PERFORMANCE NOTES**
+
+- **Open flat.** Say "October 1998. Christie's, New York." like you're reading a police report. Hold a full 3 seconds after "pulled out of a fire".
+- **Hide the name.** Slow down before "What he erased was Archimedes" and don't signal that it's coming. Give it a beat to land.
+- **Your moment is the hinge.** Tell it quieter than the Archimedes story and don't explain what it means. Go straight on to Winnicott.
+- **Let "adding ink" sit.** It's the line people will repeat. Stop walking before you say it and give it 2 seconds of silence after.
+- **Drop to nearly a whisper on "You've known for years".** Then warm up for the 3 moves, as if you're across a table.
+- **Last line.** Look at one person. Say it, hold for 3 seconds, step back.
+
+---
+
+**SOURCES**
+
+- Sale at Christie's, New York, October 1998, $2 million, anonymous buyer: [Walters Art Museum](https://thewalters.org/news/archimedes-palimpsest-imaging/), [Archimedes Palimpsest Project history](https://archimedespalimpsest.org/about/history/index.php). They differ on the day (28 or 29 October), so the script gives the month.
+- Mould and charred edges: [Art & Antiques](https://www.artandantiquesmag.com/eureka/)
+- Ioannes (Johannes) Myronas, 1229, erased Archimedes and wrote prayers over it: [Walters Art Museum](https://thewalters.org/news/lost-and-found-the-secrets-of-archimedes/), [Los Angeles Times](https://www.archimedespalimpsest.org/links/news/latimes-1-5-07.html)
+- First read by J. L. Heiberg in 1906: [British Academy, William Noel](https://www.thebritishacademy.ac.uk/documents/457/16-noel.pdf)
+- Imaging in ultraviolet, visible and infrared light, 1999 to 2008. X-rays were needed for the pages hidden under forged paintings: [Walters Art Museum](https://thewalters.org/news/lost-and-found-the-secrets-of-archimedes/), [phys.org](https://phys.org/news/2006-08-modern-technology-reveals-ancient-science.pdf)
+- Winnicott, "Ego Distortion in Terms of True and False Self", 1960: [Encyclopedia.com](https://www.encyclopedia.com/psychology/dictionaries-thesauruses-pictures-and-press-releases/self-truefalse)
